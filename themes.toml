@@ -1,0 +1,203 @@
+# Светлая тема для Helix Editor
+# Основана на актуальной документации https://docs.helix-editor.com/themes.html
+
+[theme.default]
+# Основные UI элементы
+"ui.background" = { bg = "#ffffff" }
+"ui.background.separator" = "#e1e4e8"
+"ui.cursor" = { fg = "#ffffff", bg = "#0366d6", modifiers = ["reversed"] }
+"ui.cursor.normal" = { fg = "#ffffff", bg = "#0366d6" }
+"ui.cursor.insert" = { fg = "#ffffff", bg = "#28a745" }
+"ui.cursor.select" = { fg = "#ffffff", bg = "#6f42c1" }
+"ui.cursor.match" = { fg = "#ffffff", bg = "#fd7e14" }
+"ui.cursor.primary" = { fg = "#ffffff", bg = "#0366d6" }
+"ui.cursorline.primary" = { underline = { color = "#e1e4e8", style = "line" } }
+"ui.cursorline.secondary" = { underline = { color = "#f6f8fa", style = "line" } }
+"ui.cursorcolumn.primary" = { bg = "#f6f8fa" }
+"ui.cursorcolumn.secondary" = { bg = "#f6f8fa" }
+
+# Номера строк
+"ui.linenr" = { fg = "#6a737d", bg = "#ffffff" }
+"ui.linenr.selected" = { fg = "#24292e", bg = "#f6f8fa" }
+
+# Статусная строка
+"ui.statusline" = { fg = "#ffffff", bg = "#0366d6" }
+"ui.statusline.inactive" = { fg = "#6a737d", bg = "#f6f8fa" }
+"ui.statusline.normal" = { fg = "#ffffff", bg = "#0366d6", modifiers = [
+    "bold",
+] }
+"ui.statusline.insert" = { fg = "#ffffff", bg = "#28a745", modifiers = [
+    "bold",
+] }
+"ui.statusline.select" = { fg = "#ffffff", bg = "#6f42c1", modifiers = [
+    "bold",
+] }
+"ui.statusline.separator" = { fg = "#d1d5da" }
+
+# Попапы и меню
+"ui.popup" = { fg = "#24292e", bg = "#ffffff" }
+"ui.popup.info" = { fg = "#24292e", bg = "#f6f8fa" }
+"ui.window" = { fg = "#d1d5da" }
+"ui.help" = { fg = "#24292e", bg = "#ffffff" }
+"ui.text" = "#24292e"
+"ui.text.focus" = "#0366d6"
+"ui.text.inactive" = "#6a737d"
+"ui.text.info" = "#6a737d"
+"ui.text.directory" = "#0366d6"
+
+# Виртуальные элементы
+"ui.virtual.ruler" = { bg = "#e1e4e8" }
+"ui.virtual.whitespace" = "#d1d5da"
+"ui.virtual.indent-guide" = "#d1d5da"
+"ui.virtual.inlay-hint" = { fg = "#6a737d", bg = "#f6f8fa" }
+"ui.virtual.wrap" = { fg = "#d1d5da" }
+"ui.virtual.jump-label" = { fg = "#ffffff", bg = "#0366d6" }
+
+# Меню и автодополнение
+"ui.menu" = { fg = "#24292e", bg = "#ffffff" }
+"ui.menu.selected" = { fg = "#ffffff", bg = "#0366d6" }
+"ui.menu.scroll" = { fg = "#d1d5da", bg = "#f6f8fa" }
+
+# Выделение
+"ui.selection" = { bg = "#0366d6" }
+"ui.selection.primary" = { bg = "#0366d6" }
+"ui.highlight" = { bg = "#f6f8fa" }
+"ui.highlight.frameline" = { fg = "#d73a49" }
+
+# Диагностика
+"warning" = { fg = "#ffffff", bg = "#ffa500" }
+"error" = { fg = "#ffffff", bg = "#d73a49" }
+"info" = { fg = "#ffffff", bg = "#0366d6" }
+"hint" = { fg = "#ffffff", bg = "#28a745" }
+"diagnostic" = { modifiers = ["underlined"] }
+"diagnostic.hint" = { fg = "#28a745", modifiers = ["underlined"] }
+"diagnostic.info" = { fg = "#0366d6", modifiers = ["underlined"] }
+"diagnostic.warning" = { fg = "#ffa500", modifiers = ["underlined"] }
+"diagnostic.error" = { fg = "#d73a49", modifiers = ["underlined"] }
+"diagnostic.unnecessary" = { fg = "#6a737d", modifiers = ["underlined"] }
+"diagnostic.deprecated" = { fg = "#6a737d", modifiers = ["underlined"] }
+
+# Синтаксические цвета
+"comment" = { fg = "#6a737d", modifiers = ["italic"] }
+"comment.line" = { fg = "#6a737d", modifiers = ["italic"] }
+"comment.line.documentation" = { fg = "#6a737d", modifiers = ["italic"] }
+"comment.block" = { fg = "#6a737d", modifiers = ["italic"] }
+"comment.block.documentation" = { fg = "#6a737d", modifiers = ["italic"] }
+"comment.unused" = { fg = "#6a737d", modifiers = ["italic"] }
+
+"constant" = "#005cc5"
+"constant.builtin" = "#005cc5"
+"constant.builtin.boolean" = "#005cc5"
+"constant.character" = "#032f62"
+"constant.character.escape" = "#032f62"
+"constant.numeric" = "#005cc5"
+"constant.numeric.integer" = "#005cc5"
+"constant.numeric.float" = "#005cc5"
+
+"constructor" = "#6f42c1"
+"type" = "#6f42c1"
+"type.builtin" = "#6f42c1"
+"type.enum.variant" = "#6f42c1"
+"type.parameter" = "#6f42c1"
+
+"keyword" = "#d73a49"
+"keyword.control" = "#d73a49"
+"keyword.control.conditional" = "#d73a49"
+"keyword.control.repeat" = "#d73a49"
+"keyword.control.import" = "#d73a49"
+"keyword.control.return" = "#d73a49"
+"keyword.control.exception" = "#d73a49"
+"keyword.operator" = "#d73a49"
+"keyword.directive" = "#d73a49"
+"keyword.function" = "#d73a49"
+"keyword.storage" = "#d73a49"
+"keyword.storage.type" = "#d73a49"
+"keyword.storage.modifier" = "#d73a49"
+
+"string" = "#032f62"
+"string.regexp" = "#032f62"
+"string.special" = "#032f62"
+"string.special.path" = "#032f62"
+"string.special.url" = "#032f62"
+"string.special.symbol" = "#032f62"
+
+"variable" = "#24292e"
+"variable.builtin" = "#d73a49"
+"variable.parameter" = "#24292e"
+"variable.other" = "#24292e"
+"variable.other.member" = "#24292e"
+"variable.other.member.private" = "#24292e"
+
+"function" = "#6f42c1"
+"function.builtin" = "#6f42c1"
+"function.method" = "#6f42c1"
+"function.method.private" = "#6f42c1"
+"function.macro" = "#6f42c1"
+"function.special" = "#6f42c1"
+
+"operator" = "#d73a49"
+"punctuation" = "#24292e"
+"punctuation.delimiter" = "#24292e"
+"punctuation.bracket" = "#24292e"
+"punctuation.special" = "#24292e"
+
+"tag" = "#22863a"
+"tag.builtin" = "#22863a"
+"namespace" = "#6f42c1"
+"special" = "#6f42c1"
+
+"attribute" = "#6f42c1"
+"label" = "#6f42c1"
+
+# Markup (для markdown и других разметок)
+"markup.heading" = { fg = "#24292e", modifiers = ["bold"] }
+"markup.heading.1" = { fg = "#24292e", modifiers = ["bold"] }
+"markup.heading.2" = { fg = "#24292e", modifiers = ["bold"] }
+"markup.heading.3" = { fg = "#24292e", modifiers = ["bold"] }
+"markup.heading.4" = { fg = "#24292e", modifiers = ["bold"] }
+"markup.heading.5" = { fg = "#24292e", modifiers = ["bold"] }
+"markup.heading.6" = { fg = "#24292e", modifiers = ["bold"] }
+"markup.list" = "#24292e"
+"markup.list.unnumbered" = "#24292e"
+"markup.list.numbered" = "#24292e"
+"markup.list.checked" = "#28a745"
+"markup.list.unchecked" = "#6a737d"
+"markup.bold" = { modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.link" = { fg = "#0366d6", modifiers = ["underline"] }
+"markup.link.url" = { fg = "#0366d6", modifiers = ["underline"] }
+"markup.link.label" = { fg = "#0366d6", modifiers = ["underline"] }
+"markup.link.text" = { fg = "#0366d6", modifiers = ["underline"] }
+"markup.quote" = "#6a737d"
+"markup.raw" = "#032f62"
+"markup.raw.inline" = "#032f62"
+"markup.raw.block" = "#032f62"
+"markup.underline" = { modifiers = ["underline"] }
+
+# Diff (изменения в git)
+"diff.plus" = { fg = "#28a745", bg = "#f0fff4" }
+"diff.plus.gutter" = { fg = "#28a745" }
+"diff.minus" = { fg = "#d73a49", bg = "#ffeef0" }
+"diff.minus.gutter" = { fg = "#d73a49" }
+"diff.delta" = { fg = "#ffa500", bg = "#fff8e1" }
+"diff.delta.moved" = { fg = "#6f42c1", bg = "#f8f4ff" }
+"diff.delta.conflict" = { fg = "#d73a49", bg = "#ffeef0" }
+"diff.delta.gutter" = { fg = "#ffa500" }
+
+# Snippet placeholders
+"tabstop" = { fg = "#6a737d", bg = "#f6f8fa" }
+
+# Markup для UI элементов
+"markup.normal.completion" = { fg = "#24292e", bg = "#ffffff" }
+"markup.normal.hover" = { fg = "#24292e", bg = "#ffffff" }
+"markup.heading.completion" = { fg = "#24292e", bg = "#ffffff", modifiers = [
+    "bold",
+] }
+"markup.heading.hover" = { fg = "#24292e", bg = "#ffffff", modifiers = [
+    "bold",
+] }
+"markup.raw.inline.completion" = { fg = "#032f62", bg = "#ffffff" }
+"markup.raw.inline.hover" = { fg = "#032f62", bg = "#ffffff" }
+"markup.raw.block.completion" = { fg = "#032f62", bg = "#ffffff" }
+"markup.raw.block.hover" = { fg = "#032f62", bg = "#ffffff" }

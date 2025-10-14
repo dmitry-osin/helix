@@ -1,0 +1,89 @@
+[[language]]
+name = "clojure"
+language-servers = ["clojure-lsp"]
+indent = { tab-width = 2, unit = "  " }
+formatter = { command = "clojure-lsp", args = ["--stdin"] }
+file-types = ["clj", "cljs", "cljc", "edn"]
+scope = "source.clojure"
+injection-regex = "clojure"
+
+[language.auto-pairs]
+'(' = ')'
+'{' = '}'
+'[' = ']'
+'"' = '"'
+'`' = '`'
+
+[[language]]
+name = "rust"
+language-servers = ["rust-analyzer"]
+
+[language.auto-pairs]
+'(' = ')'
+'{' = '}'
+'[' = ']'
+'"' = '"'
+'`' = '`'
+'<' = '>'
+
+[[language]]
+name = "go"
+language-servers = ["gopls"]
+
+[language.auto-pairs]
+'(' = ')'
+'{' = '}'
+'[' = ']'
+'"' = '"'
+'`' = '`'
+
+[[language]]
+name = "python"
+language-servers = ["pylyzer"]
+
+[language.auto-pairs]
+'(' = ')'
+'{' = '}'
+'[' = ']'
+'"' = '"'
+'`' = '`'
+
+[[language]]
+name = "markdown"
+language-servers = ["markdown-lsp"]
+
+[[language]]
+name = "toml"
+language-servers = ["taplo"]
+
+[language.auto-pairs]
+'[' = ']'
+
+[[language]]
+name = "yaml"
+language-servers = ["yaml-language-server"]
+
+[[language]]
+name = "json"
+language-servers = ["json-lsp"]
+
+[language.auto-pairs]
+'{' = '}'
+'[' = ']'
+'"' = '"'
+'`' = '`'
+
+[[language]]
+name = "bash"
+language-servers = ["bash-language-server"]
+
+[language.auto-pairs]
+'(' = ')'
+'{' = '}'
+'[' = ']'
+'"' = '"'
+'`' = '`'
+
+[[language]]
+name = "powershell"
+language-servers = ["powershell-language-server"]
